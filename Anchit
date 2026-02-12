@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Anchit Vachher</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: white;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-weight: normal;
+    color: #cccccc;
+    margin-bottom: 40px;
+}
+
+.section {
+    background: rgba(255,255,255,0.07);
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+a {
+    color: #00d4ff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 30px;
+    background: #00d4ff;
+    color: black;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: white;
+}
+
+.footer {
+    margin-top: 40px;
+    font-size: 14px;
+    color: #aaaaaa;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Anchit Vachher</h1>
+<h2>Business Analytics | Sales | Growth</h2>
+
+<div class="section">
+<h3>About Me</h3>
+<p>
+After completing my Master’s in Business Analytics at La Trobe University, I broadened my global perspective through solo travel across the Asia Pacific and Europe. These experiences strengthened my curiosity, adaptability, and resilience — qualities reinforced through marathon training and endurance sport.
+</p>
+
+<p>
+With a commerce background and strong interest in technology, I thrive on solving business problems, building meaningful relationships, and contributing to sustainable growth.
+</p>
+</div>
+
+<div class="section">
+<h3>Get In Touch</h3>
+<p>Email: <a href="mailto:anchitvachher98@gmail.com">anchitvachher98@gmail.com</a></p>
+<p>Australia: <a href="tel:+61420993224">+61 420 993 224</a></p>
+<p>India: <a href="tel:+919873344299">+91 987 33 44 299</a></p>
+
+<p>
+LinkedIn: 
+<a href="https://www.linkedin.com/in/anchitvachher98/" target="_blank">
+linkedin.com/in/anchitvachher98
+</a>
+</p>
+
+<p>
+X (Twitter): 
+<a href="https://x.com/anchitvachher98" target="_blank">
+x.com/anchitvachher98
+</a>
+</p>
+
+<a class="button" href="mailto:anchitvachher98@gmail.com">
+Feel Free to Reach Out
+</a>
+
+</div>
+
+<div class="footer">
+© 2026 Anchit Vachher
+</div>
+
+</div>
+
+</body>
+</html>
